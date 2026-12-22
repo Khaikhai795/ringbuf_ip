@@ -1,0 +1,9 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../ringbuf_axi_vip.ip_user_files/bd/design_1/ipshared/9e6c/hdl/ringbuf_core.vhd" \
+"../../../../ringbuf_axi_vip.ip_user_files/bd/design_1/ipshared/9e6c/hdl/ringbuf_ip_v1_0_S_AXI.vhd" \
+"../../../../ringbuf_axi_vip.ip_user_files/bd/design_1/ipshared/9e6c/hdl/ringbuf_ip_v1_0.vhd" \
+"../../../../ringbuf_axi_vip.ip_user_files/bd/design_1/ip/design_1_ringbuf_ip_0_0/sim/design_1_ringbuf_ip_0_0.vhd" \
+
+# Do not sort compile order
+nosort

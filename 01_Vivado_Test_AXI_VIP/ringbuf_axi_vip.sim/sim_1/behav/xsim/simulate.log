@@ -1,0 +1,10 @@
+Time resolution is 1 ps
+XilinxAXIVIP: Found at Path: tb_ringbuf_vip.dut.design_1_i.axi_vip_0.inst
+=== Starting tb_ringbuf_vip (Lab 8 AXI VIP Simulation) ===
+--- VIP Step 1: Check reset defaults ---
+--- VIP Step 2: Soft trigger capture on SW[3:0] ---
+--- VIP Step 3: Continuous sampling & wrap-around (>256 bytes) ---
+INFO: Continuous sampling captured TOTAL_SAMPLES=277, OVF_CNT=21, LED=4'b1110
+ALL AXI VIP TESTS PASSED (0 errors)
+Executing Axi4 End Of Simulation checks
+$finish called at time : 14145 ns : File "C:/Users/PC/Downloads/KTHP_TKHTN/sim/tb_ringbuf_vip.sv" Line 195

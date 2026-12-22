@@ -1,0 +1,23 @@
+Nothing to build in platform 'design_1_wrapper'
+
+17:02:57 **** Incremental Build of configuration Debug for project ringbuf_platform ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -IC:/Users/PC/Downloads/KTHP_TKHTN/vitis_ws/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/standalone_microblaze_0/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+'Finished building: ../src/main.c'
+' '
+'Building target: ringbuf_platform.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -LC:/Users/PC/Downloads/KTHP_TKHTN/vitis_ws/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/standalone_microblaze_0/bsplib/lib -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "ringbuf_platform.elf"  ./src/main.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: ringbuf_platform.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size ringbuf_platform.elf  |tee "ringbuf_platform.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  22424	    272	   3104	  25800	   64c8	ringbuf_platform.elf
+'Finished building: ringbuf_platform.elf.size'
+' '
+17:02:58 **** Incremental Build of configuration Debug for project ringbuf_platform_system ****
+make all 
+Skipping SD card image generation. Reason: "The system project only has applications for microblaze processors."

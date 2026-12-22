@@ -1,0 +1,31 @@
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L axi_infrastructure_v1_1_0 -L axi_vip_v1_1_13 -L uvm -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_ringbuf_vip_behav xil_defaultlib.tb_ringbuf_vip xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package xilinx_vip.axi_vip_pkg
+Compiling package xilinx_vip.xil_common_vip_pkg
+Compiling package std.std
+Compiling module xilinx_vip.axi_vip_axi4pc(WDATA_WIDTH=32,RD...
+Compiling module xilinx_vip.cb
+Compiling module xilinx_vip.axi_vip_if(C_AXI_PROTOCOL=2,C_AX...
+Compiling module axi_vip_v1_1_13.axi_vip_v1_1_13_top(C_AXI_PROTOC...
+Compiling module xil_defaultlib.design_1_axi_vip_0_0
+Compiling architecture rtl of entity xil_defaultlib.ringbuf_core [ringbuf_core_default]
+Compiling architecture arch_imp of entity xil_defaultlib.ringbuf_ip_v1_0_S_AXI [ringbuf_ip_v1_0_s_axi_default]
+Compiling architecture arch_imp of entity xil_defaultlib.ringbuf_ip_v1_0 [ringbuf_ip_v1_0_default]
+Compiling architecture design_1_ringbuf_ip_0_0_arch of entity xil_defaultlib.design_1_ringbuf_ip_0_0 [design_1_ringbuf_ip_0_0_default]
+Compiling module xil_defaultlib.design_1
+Compiling module xil_defaultlib.design_1_wrapper
+Compiling module xil_defaultlib.tb_ringbuf_vip
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_ringbuf_vip_behav

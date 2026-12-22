@@ -1,0 +1,299 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Fri Dec 18 16:14:34 2026
+# Process ID: 4372
+# Current directory: C:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.runs/design_1_ringbuf_ip_0_0_synth_1
+# Command line: vivado.exe -log design_1_ringbuf_ip_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_ringbuf_ip_0_0.tcl
+# Log file: C:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.runs/design_1_ringbuf_ip_0_0_synth_1/design_1_ringbuf_ip_0_0.vds
+# Journal file: C:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.runs/design_1_ringbuf_ip_0_0_synth_1\vivado.jou
+# Running On: MSI, OS: Windows, CPU Frequency: 2304 MHz, CPU Physical cores: 8, Host memory: 16866 MB
+#-----------------------------------------------------------
+source design_1_ringbuf_ip_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 387.066 ; gain = 49.887
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/PC/Downloads/KTHP_TKHTN/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2022.2/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is c:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.cache/ip 
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_ringbuf_ip_0_0
+Command: synth_design -top design_1_ringbuf_ip_0_0 -part xc7a35ticsg324-1L -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 25956
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:01:04 . Memory (MB): peak = 1202.754 ; gain = 406.773
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'design_1_ringbuf_ip_0_0' [c:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.gen/sources_1/bd/design_1/ip/design_1_ringbuf_ip_0_0/synth/design_1_ringbuf_ip_0_0.vhd:84]
+	Parameter SW_WIDTH bound to: 4 - type: integer 
+	Parameter DEFAULT_PERIOD bound to: 10000000 - type: integer 
+	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S_AXI_ADDR_WIDTH bound to: 5 - type: integer 
+INFO: [Synth 8-3491] module 'ringbuf_ip_v1_0' declared at 'c:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.gen/sources_1/bd/design_1/ipshared/9e6c/hdl/ringbuf_ip_v1_0.vhd:11' bound to instance 'U0' of component 'ringbuf_ip_v1_0' [c:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.gen/sources_1/bd/design_1/ip/design_1_ringbuf_ip_0_0/synth/design_1_ringbuf_ip_0_0.vhd:154]
+INFO: [Synth 8-638] synthesizing module 'ringbuf_ip_v1_0' [c:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.gen/sources_1/bd/design_1/ipshared/9e6c/hdl/ringbuf_ip_v1_0.vhd:51]
+INFO: [Synth 8-638] synthesizing module 'ringbuf_ip_v1_0_S_AXI' [c:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.gen/sources_1/bd/design_1/ipshared/9e6c/hdl/ringbuf_ip_v1_0_S_AXI.vhd:70]
+INFO: [Synth 8-226] default block is never used [c:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.gen/sources_1/bd/design_1/ipshared/9e6c/hdl/ringbuf_ip_v1_0_S_AXI.vhd:332]
+INFO: [Synth 8-638] synthesizing module 'ringbuf_core' [c:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.gen/sources_1/bd/design_1/ipshared/9e6c/hdl/ringbuf_core.vhd:53]
+INFO: [Synth 8-256] done synthesizing module 'ringbuf_core' (0#1) [c:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.gen/sources_1/bd/design_1/ipshared/9e6c/hdl/ringbuf_core.vhd:53]
+INFO: [Synth 8-256] done synthesizing module 'ringbuf_ip_v1_0_S_AXI' (0#1) [c:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.gen/sources_1/bd/design_1/ipshared/9e6c/hdl/ringbuf_ip_v1_0_S_AXI.vhd:70]
+INFO: [Synth 8-256] done synthesizing module 'ringbuf_ip_v1_0' (0#1) [c:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.gen/sources_1/bd/design_1/ipshared/9e6c/hdl/ringbuf_ip_v1_0.vhd:51]
+INFO: [Synth 8-256] done synthesizing module 'design_1_ringbuf_ip_0_0' (0#1) [c:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.gen/sources_1/bd/design_1/ip/design_1_ringbuf_ip_0_0/synth/design_1_ringbuf_ip_0_0.vhd:84]
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[2] in module ringbuf_ip_v1_0_S_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[1] in module ringbuf_ip_v1_0_S_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[0] in module ringbuf_ip_v1_0_S_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[2] in module ringbuf_ip_v1_0_S_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[1] in module ringbuf_ip_v1_0_S_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[0] in module ringbuf_ip_v1_0_S_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:01:46 . Memory (MB): peak = 1299.797 ; gain = 503.816
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:01:48 . Memory (MB): peak = 1299.797 ; gain = 503.816
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:01:48 . Memory (MB): peak = 1299.797 ; gain = 503.816
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 1299.797 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1396.230 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.146 . Memory (MB): peak = 1396.230 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:18 ; elapsed = 00:02:16 . Memory (MB): peak = 1396.230 ; gain = 600.250
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:18 ; elapsed = 00:02:16 . Memory (MB): peak = 1396.230 ; gain = 600.250
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:02:16 . Memory (MB): peak = 1396.230 ; gain = 600.250
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:18 ; elapsed = 00:02:18 . Memory (MB): peak = 1396.230 ; gain = 600.250
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 1     
+	   2 Input    9 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 2     
+	               16 Bit    Registers := 1     
+	                9 Bit    Registers := 1     
+	                8 Bit    Registers := 3     
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 2     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 12    
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 1     
+	   4 Input   32 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 5     
+	   2 Input    8 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 23    
+	   4 Input    1 Bit        Muxes := 5     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module design_1_ringbuf_ip_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module design_1_ringbuf_ip_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module design_1_ringbuf_ip_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module design_1_ringbuf_ip_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module design_1_ringbuf_ip_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module design_1_ringbuf_ip_0_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:02:24 . Memory (MB): peak = 1396.230 ; gain = 600.250
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++------------------------+------------------------------------------------------+----------------+----------------------+--------------+
+|Module Name             | RTL Object                                           | Inference      | Size (Depth x Width) | Primitives   | 
++------------------------+------------------------------------------------------+----------------+----------------------+--------------+
+|design_1_ringbuf_ip_0_0 | U0/ringbuf_ip_v1_0_S_AXI_inst/u_ringbuf_core/mem_reg | User Attribute | 256 x 4              | RAM64M x 24  | 
++------------------------+------------------------------------------------------+----------------+----------------------+--------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:27 ; elapsed = 00:02:30 . Memory (MB): peak = 1396.230 ; gain = 600.250
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:27 ; elapsed = 00:02:30 . Memory (MB): peak = 1396.230 ; gain = 600.250
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++------------------------+------------------------------------------------------+----------------+----------------------+--------------+
+|Module Name             | RTL Object                                           | Inference      | Size (Depth x Width) | Primitives   | 
++------------------------+------------------------------------------------------+----------------+----------------------+--------------+
+|design_1_ringbuf_ip_0_0 | U0/ringbuf_ip_v1_0_S_AXI_inst/u_ringbuf_core/mem_reg | User Attribute | 256 x 4              | RAM64M x 24  | 
++------------------------+------------------------------------------------------+----------------+----------------------+--------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:27 ; elapsed = 00:02:31 . Memory (MB): peak = 1396.230 ; gain = 600.250
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:32 ; elapsed = 00:02:35 . Memory (MB): peak = 1396.230 ; gain = 600.250
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:32 ; elapsed = 00:02:35 . Memory (MB): peak = 1396.230 ; gain = 600.250
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:32 ; elapsed = 00:02:36 . Memory (MB): peak = 1396.230 ; gain = 600.250
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:32 ; elapsed = 00:02:36 . Memory (MB): peak = 1396.230 ; gain = 600.250
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:32 ; elapsed = 00:02:36 . Memory (MB): peak = 1396.230 ; gain = 600.250
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:32 ; elapsed = 00:02:36 . Memory (MB): peak = 1396.230 ; gain = 600.250
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |    34|
+|2     |LUT1     |    42|
+|3     |LUT2     |    13|
+|4     |LUT3     |    10|
+|5     |LUT4     |    78|
+|6     |LUT5     |    54|
+|7     |LUT6     |    56|
+|8     |MUXF7    |     3|
+|9     |RAM64M   |     8|
+|10    |RAM64X1D |     8|
+|11    |FDRE     |   193|
+|12    |FDSE     |    10|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:32 ; elapsed = 00:02:36 . Memory (MB): peak = 1396.230 ; gain = 600.250
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 7 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:21 ; elapsed = 00:02:16 . Memory (MB): peak = 1396.230 ; gain = 503.816
+Synthesis Optimization Complete : Time (s): cpu = 00:00:32 ; elapsed = 00:02:36 . Memory (MB): peak = 1396.230 ; gain = 600.250
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1396.230 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 53 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1396.230 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 16 instances were transformed.
+  RAM64M => RAM64M (RAMD64E(x4)): 8 instances
+  RAM64X1D => RAM64X1D (RAMD64E(x2)): 8 instances
+
+Synth Design complete, checksum: 92fd3a9
+INFO: [Common 17-83] Releasing license: Synthesis
+31 Infos, 14 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:38 ; elapsed = 00:02:50 . Memory (MB): peak = 1396.230 ; gain = 976.965
+INFO: [Common 17-1381] The checkpoint 'C:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.runs/design_1_ringbuf_ip_0_0_synth_1/design_1_ringbuf_ip_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP design_1_ringbuf_ip_0_0, cache-ID = dcd0e4521f64432b
+INFO: [Coretcl 2-1174] Renamed 3 cell refs.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/PC/Downloads/KTHP_TKHTN/02_Vivado_SoC_MicroBlaze_XSA/ringbuf_soc.runs/design_1_ringbuf_ip_0_0_synth_1/design_1_ringbuf_ip_0_0.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file design_1_ringbuf_ip_0_0_utilization_synth.rpt -pb design_1_ringbuf_ip_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 18 16:17:39 2026...
