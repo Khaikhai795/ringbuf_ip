@@ -1,10 +1,11 @@
 # Ring Buffer IP (256-Byte) — Đề tài 59
 
 **Đề tài 59:** Thiết kế IP bộ đệm vòng (Ring Buffer) dung lượng 256 byte, ghi dữ liệu liên tục từ Switch theo chu kỳ lấy mẫu, tích hợp hệ thống SoC MicroBlaze trên FPGA.
-Đề tài môn Thiết kế hệ thống nhúng — Học viện Kỹ thuật Mật mã (KMA), Khoa Điện tử - Vi mạch.
 
-Sinh viên thực hiện: Phạm Quang Khải (DT070223)
-Giảng viên hướng dẫn: ThS. Nguyễn Thanh Ngọc
+Đề tài môn **Thiết kế hệ thống nhúng** — **Học viện Kỹ thuật Mật mã (KMA)**, Khoa Điện tử - Vi mạch.
+
+- **Sinh viên thực hiện:** Phạm Quang Khải (`DT070223`)
+- **Giảng viên hướng dẫn:** ThS. Nguyễn Thanh Ngọc
 ---
 
 ## 📋 Tổng quan
