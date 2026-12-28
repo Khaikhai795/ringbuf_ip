@@ -63,9 +63,9 @@ Dự án thiết kế, kiểm chứng mô phỏng và triển khai thực tế m
 
 | Testbench | Thời gian | Nội dung kiểm chứng chính | Kết quả |
 | :--- | :---: | :--- | :---: |
-| `tb_ringbuf_core.vhd` | `31 347 ns` | Reset, 2-FF sync (`SW_WIDTH=8/4`), kẹp `PERIOD=0`, ghi vòng 300 byte, `FREEZE`, ghi+đọc đồng thời tại `0/10/256`. | **PASS (0 lỗi)** |
-| `tb_ringbuf_axi.sv` | `77 740 ns` | Thanh ghi R/W/RO/W1P, đọc rỗng `POP_DATA`, ghi vòng 270 mẫu, `PEEK`, backpressure `RREADY=0` (5 & 3 chu kỳ). | **PASS (0 lỗi)** |
-| `tb_ringbuf_vip.sv` | `14 145 ns` | Kiểm thử chuẩn Lab 8 với Xilinx AXI VIP (`0xC000_0000`, reset 20 chu kỳ), `TOTAL=277, OVF=21, LED=4'b1110`. | **PASS (0 lỗi)** |
+| `tb_ringbuf_core.vhd` | `31 347 ns` | Reset, 2-FF sync (`SW_WIDTH=8/4`), kẹp `PERIOD=0`, ghi vòng 300 byte, `FREEZE`, ghi+đọc đồng thời tại `0/10/256`. | **PASS   (0 lỗi)** |
+| `tb_ringbuf_axi.sv` | `77 740 ns` | Thanh ghi R/W/RO/W1P, đọc rỗng `POP_DATA`, ghi vòng 270 mẫu, `PEEK`, backpressure `RREADY=0` (5 & 3 chu kỳ). | **PASS   (0 lỗi)** |
+| `tb_ringbuf_vip.sv` | `14 145 ns` | Kiểm thử chuẩn Lab 8 với Xilinx AXI VIP (`0xC000_0000`, reset 20 chu kỳ), `TOTAL=277, OVF=21, LED=4'b1110`. | **PASS   (0 lỗi)** |
 
 ### Tài nguyên tổng hợp riêng IP `ringbuf_ip_v1_0` (`xc7a35ticsg324-1L`)
 - **Slice LUTs:** `246 / 20 800` (**1,18%**)
