@@ -7,6 +7,7 @@ Học phần **Thiết kế Hệ thống Nhúng** — **Học viện Kỹ thuậ
 - **Sinh viên thực hiện:** Phạm Quang Khải (`DT070223` — Lớp `L02`)
 - **Giảng viên hướng dẫn:** ThS. Nguyễn Thanh Ngọc
 - **Báo cáo cuối kỳ (PDF):** [DT070223_Phạm Quang Khải.pdf](./DT070223_Ph%E1%BA%A1m%20Quang%20Kh%E1%BA%A3i.pdf)
+- **Video demo thực nghiệm (YouTube):** [Xem video Full HD — TH1–TH6 trên Digilent Arty A7-35T](https://youtu.be/BPEoBAW7Bls)
 
 ---
 
@@ -73,6 +74,26 @@ Dự án thiết kế, kiểm chứng mô phỏng và triển khai thực tế m
 - **CARRY4:** `34 / 5 200` (**0,65%**)
 - **Distributed RAM (LUTRAM):** `8 RAM64M + 8 RAM64X1D`
 - **Block RAM / DSP48E1 / Latch:** **`0 / 0 / 0`** *(BRAM của chip được dành cho 64 KB bộ nhớ cục bộ của MicroBlaze trong SoC)*
+
+---
+
+## 🎬 Video demo thực nghiệm
+
+[![Video Demo ringbuf_ip trên Digilent Arty A7-35T](https://img.youtube.com/vi/BPEoBAW7Bls/hqdefault.jpg)](https://youtu.be/BPEoBAW7Bls)
+
+> **Xem trực tiếp trên YouTube (Full HD 1080p, 07:17):** https://youtu.be/BPEoBAW7Bls
+
+| Mốc thời gian | Nội dung |
+| :---: | :--- |
+| [`00:00`](https://youtu.be/BPEoBAW7Bls?t=0s) | Giới thiệu đề tài 59 (`ringbuf_ip`) |
+| [`00:04`](https://youtu.be/BPEoBAW7Bls?t=4s) | Tổng quan & Kho mã nguồn GitHub |
+| [`00:55`](https://youtu.be/BPEoBAW7Bls?t=55s) | **TH1:** Khởi động & `SelfTest PASS` |
+| [`01:42`](https://youtu.be/BPEoBAW7Bls?t=102s) | **TH2:** `SOFT_TRIG`, `PEEK` & `POP` FIFO |
+| [`02:49`](https://youtu.be/BPEoBAW7Bls?t=169s) | **TH3:** Lấy mẫu liên tục theo chu kỳ |
+| [`03:55`](https://youtu.be/BPEoBAW7Bls?t=235s) | **TH4:** Đầy 256 byte & Ghi đè vòng `OVERWRITE` |
+| [`05:31`](https://youtu.be/BPEoBAW7Bls?t=331s) | **TH5 & TH6:** `FREEZE-ON-FULL`, `CLR_OVF` & `CLEAR` |
+| [`07:01`](https://youtu.be/BPEoBAW7Bls?t=421s) | **TH6:** `CLR_OVF`, `CLEAR` & bảo vệ đọc rỗng (tiếp) |
+| [`07:13`](https://youtu.be/BPEoBAW7Bls?t=433s) | Tổng kết & Liên kết GitHub |
 
 ---
 
